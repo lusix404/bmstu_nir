@@ -1,0 +1,15 @@
+*.aux*
+*.bcf*
+*.blg
+*.toc
+*.xml
+*.out
+*.fdb_latexmk
+*.fls
+*.log
+*svg-inkscape*
+*.bbl*
+*.gz
+*.synctex.gz
+*.toc
+*.bib
